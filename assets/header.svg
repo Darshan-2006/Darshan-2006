@@ -1,98 +1,81 @@
-<svg width="100%" height="100%" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="100%" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Background Gradient -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#080C14" />
+      <stop offset="0%" stop-color="#060E18" />
+      <stop offset="50%" stop-color="#0B192B" />
+      <stop offset="100%" stop-color="#071320" />
     </linearGradient>
 
-    <!-- Subtle Accent Glow -->
-    <radialGradient id="blueGlow" cx="85%" cy="30%" r="60%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.18" />
-      <stop offset="60%" stop-color="#1E3A8A" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    <radialGradient id="oceanGlow" cx="84%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="45%" stop-color="#2DD4BF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#071320" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Border Linear Gradient -->
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.8" />
-      <stop offset="35%" stop-color="#3B82F6" stop-opacity="0.6" />
-      <stop offset="70%" stop-color="#1E293B" stop-opacity="0.8" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.4" />
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.35" />
     </linearGradient>
 
-    <!-- Top Accent Bar Gradient -->
     <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" />
-      <stop offset="50%" stop-color="#60A5FA" />
-      <stop offset="100%" stop-color="#2563EB" />
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#7DD3FC" />
     </linearGradient>
   </defs>
 
   <style>
-    .kicker { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #60A5FA; letter-spacing: 3px; text-transform: uppercase; }
-    .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 42px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.5px; }
-    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 500; fill: #94A3B8; letter-spacing: 0.5px; }
-    .meta { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #64748B; }
-    .meta-strong { fill: #CBD5E1; font-weight: 500; }
-    .pill-bg { fill: #1E293B; fill-opacity: 0.6; stroke: #334155; stroke-width: 1; rx: 14; }
-    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #93C5FD; letter-spacing: 0.8px; }
-    .stat-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #64748B; letter-spacing: 1.5px; text-transform: uppercase; }
-    .stat-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #E2E8F0; }
-    .grid-line { stroke: #1E293B; stroke-opacity: 0.35; stroke-dasharray: 3 3; }
+    .pill-bg { fill: #0E2238; fill-opacity: 0.8; stroke: #29496B; stroke-width: 1; }
+    .pill-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; fill: #7DD3FC; letter-spacing: 1.4px; }
+    .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.5px; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 600; fill: #DCEAF7; letter-spacing: 0.2px; }
+    .edu { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 400; fill: #8CA6C0; }
+    .prog { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #5EEAD4; }
+    .card { fill: #0C1C2E; fill-opacity: 0.85; stroke: #1E3A5F; stroke-width: 1; }
+    .card-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 700; fill: #7DD3FC; letter-spacing: 1.5px; }
+    .card-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 600; fill: #E2E8F0; }
+    .grid-line { stroke: #1E3A5F; stroke-opacity: 0.35; stroke-dasharray: 3 4; }
   </style>
 
-  <!-- Container Box -->
-  <rect x="1" y="1" width="1198" height="298" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
-  <rect x="1" y="1" width="1198" height="298" rx="12" fill="url(#blueGlow)" />
+  <!-- Base Frame -->
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="url(#oceanGlow)" />
+  <path d="M 56 1 L 310 1" stroke="url(#accentBar)" stroke-width="3" stroke-linecap="round" />
 
-  <!-- Subtle Top Accent Indicator -->
-  <path d="M 60 1 L 260 1" stroke="url(#accentBar)" stroke-width="3" stroke-linecap="round" />
+  <!-- Subtle Right Architectural Grid -->
+  <line x1="824" y1="28" x2="1156" y2="28" class="grid-line" />
+  <line x1="824" y1="292" x2="1156" y2="292" class="grid-line" />
+  <line x1="824" y1="28" x2="824" y2="292" class="grid-line" />
+  <line x1="1156" y1="28" x2="1156" y2="292" class="grid-line" />
 
-  <!-- Decorative Architectural Grid Lines on the Right -->
-  <line x1="860" y1="30" x2="1140" y2="30" class="grid-line" />
-  <line x1="860" y1="100" x2="1140" y2="100" class="grid-line" />
-  <line x1="860" y1="170" x2="1140" y2="170" class="grid-line" />
-  <line x1="860" y1="240" x2="1140" y2="240" class="grid-line" />
-  <line x1="930" y1="20" x2="930" y2="250" class="grid-line" />
-  <line x1="1070" y1="20" x2="1070" y2="250" class="grid-line" />
+  <!-- Left Identity Block -->
+  <g transform="translate(56, 44)">
+    <rect x="0" y="0" width="338" height="28" rx="14" class="pill-bg" />
+    <circle cx="16" cy="14" r="4" fill="#5EEAD4" />
+    <text x="28" y="18" class="pill-txt">AI/ML · GENERATIVE AI · DATA SCIENCE</text>
 
-  <!-- Left Main Content Block -->
-  <g transform="translate(60, 48)">
-    <!-- Status / Role Pill -->
-    <rect x="0" y="0" width="220" height="28" class="pill-bg" />
-    <circle cx="16" cy="14" r="4" fill="#38BDF8" />
-    <text x="28" y="18" class="pill-text">AI &amp; DATA SCIENCE</text>
+    <text x="0" y="78" class="name">DARSHAN R.</text>
+    <text x="0" y="112" class="role">AI/ML Developer | Generative AI | Data Science</text>
+    <text x="0" y="140" class="edu">MCA in Artificial Intelligence · Dayananda Sagar  |  BCA (8.97 CGPA) · Bengaluru, India</text>
 
-    <!-- Name Heading -->
-    <text x="0" y="74" class="name">DARSHAN R.</text>
-
-    <!-- Education Subtitle -->
-    <text x="0" y="110" class="title">MCA (Artificial Intelligence) <tspan fill="#475569">|</tspan> <tspan class="meta-strong">Dayananda Sagar</tspan></text>
-    <text x="0" y="136" class="meta">BCA Graduate, Bangalore Institute of Management Science &amp; Research (BIMSR)</text>
-
-    <!-- Concise Mission / Specialization Statement -->
-    <text x="0" y="186" class="meta" style="font-size: 14.5px; fill: #94A3B8;">
-      Engineering practical solutions through machine learning, business intelligence, and analytical data modeling.
-    </text>
+    <!-- Engineering Progression Track -->
+    <rect x="0" y="168" width="732" height="44" rx="10" fill="#0B1D30" stroke="#224364" stroke-width="1" />
+    <text x="16" y="195" class="prog">Data Science  →  Machine Learning  →  Deep Learning  →  Generative AI  →  Agentic AI  →  Intelligent Apps</text>
   </g>
 
-  <!-- Right Metrics / Focus Cards Block -->
-  <g transform="translate(860, 48)">
-    <!-- Domain Focus Card 1 -->
-    <rect x="0" y="0" width="280" height="56" rx="8" fill="#131C2E" stroke="#1E293B" stroke-width="1" />
-    <text x="18" y="24" class="stat-label">CORE FOCUS</text>
-    <text x="18" y="44" class="stat-val">Machine Learning &amp; AI Systems</text>
+  <!-- Right Focus Stack -->
+  <g transform="translate(838, 44)">
+    <rect x="0" y="0" width="304" height="68" rx="10" class="card" />
+    <text x="16" y="25" class="card-lbl">GENERATIVE &amp; AGENTIC AI</text>
+    <text x="16" y="48" class="card-val">LLMs · Multimodal RAG · MCP · Agents</text>
 
-    <!-- Domain Focus Card 2 -->
-    <rect x="0" y="68" width="280" height="56" rx="8" fill="#131C2E" stroke="#1E293B" stroke-width="1" />
-    <text x="18" y="92" class="stat-label">BUSINESS INTELLIGENCE</text>
-    <text x="18" y="112" class="stat-val">Power BI · DAX · Star Schema</text>
+    <rect x="0" y="82" width="304" height="68" rx="10" class="card" />
+    <text x="16" y="107" class="card-lbl">MACHINE LEARNING &amp; NLP</text>
+    <text x="16" y="130" class="card-val">Scikit-learn · Classification · Semantic Search</text>
 
-    <!-- Domain Focus Card 3 -->
-    <rect x="0" y="136" width="280" height="56" rx="8" fill="#131C2E" stroke="#1E293B" stroke-width="1" />
-    <text x="18" y="160" class="stat-label">DATA ENGINEERING</text>
-    <text x="18" y="180" class="stat-val">Python · SQL · ETL · Pandas</text>
+    <rect x="0" y="164" width="304" height="68" rx="10" class="card" />
+    <text x="16" y="189" class="card-lbl">DATA SCIENCE &amp; ANALYTICS</text>
+    <text x="16" y="212" class="card-val">Python · SQL · Pandas · Power BI · EDA</text>
   </g>
 </svg>
