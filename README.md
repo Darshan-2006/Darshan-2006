@@ -96,17 +96,20 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 
 ---
 
-### 02. [ELSA — Personal AI Companion](https://github.com/Darshan-2006/elsa-personal-ai-companion)
-*A local-first personal AI companion combining spatial 3D WebGL presence, on-device neural voice, persistent memory, and connected workflows.*
+### 02. [ELSA — Personal AI Companion & Creative Studio](https://github.com/Darshan-2006/elsa-personal-ai-companion)
+*A local-first personal AI companion and integrated 8-mode creative studio combining spatial 3D WebGL presence, persistent memory, multilingual voice & vision, multi-scene AI video production, and OAuth-secured YouTube publishing.*
 
 <a href="https://github.com/Darshan-2006/elsa-personal-ai-companion">
-  <img src="https://raw.githubusercontent.com/Darshan-2006/elsa-personal-ai-companion/main/assets/branding/elsa-banner.png" alt="ELSA Personal AI Companion" width="100%" />
+  <img src="https://raw.githubusercontent.com/Darshan-2006/elsa-personal-ai-companion/main/assets/branding/elsa-showcase-poster.png" alt="ELSA Personal AI Companion & Creative Studio Showcase" width="100%" />
 </a>
 
-- **Problem:** Most personal assistants are stateless chat boxes lacking continuous visual presence, local privacy, and persistent memory across sessions.
-- **What I Implemented:** Built a `React` + `Three.js` holographic orb interface, local `SQLite` WAL + FTS5 cognitive memory graph, multi-model routing gateway, and on-device voice interaction designed for zero-cost local execution.
-- **Technologies:** `JavaScript` · `React` · `Three.js` · `Node.js` · `SQLite (FTS5)` · `ONNX / Voice`
-- **Repository:** [`Darshan-2006/elsa-personal-ai-companion`](https://github.com/Darshan-2006/elsa-personal-ai-companion)
+- **Problem:** Most AI assistants are stateless chat boxes detached from continuous spatial presence, persistent local memory, creative media pipelines, and publishing workflows.
+- **What I Implemented:**
+  - **Personal AI Companion:** Engineered a `React 19` + `Three.js` holographic orb interface, local `SQLite` WAL + FTS5 cognitive memory graph with contradiction consolidation, `kokoro-js` on-device ONNX voice + webcam perception, OmniRoute multi-model gateway, and `49` sandboxed tools (including 7 Google Workspace OAuth connectors).
+  - **Creative Studio & Content Production Pipeline:** Built an 8-mode Creative Studio (`Image`, `Video`, `Cinema Optics`, `Voice`, `Lip Sync`, `Production`, `YouTube`, `Creations`) with multi-provider routing (`FLUX`, Hugging Face ZeroGPU `LTX`, ComfyUI, WanGP), FFmpeg bridge-frame video extension, multilingual narration (`English` & `Kannada` F/M), and an end-to-end **Idea → Script → Storyboard → Visuals → Narration → Subtitles → Master MP4** pipeline.
+  - **YouTube Studio Integration:** Added OAuth 2.0 (`youtube.readonly`, `youtube.upload`) with AES-256-GCM token isolation, channel profile/stats inspection, resumable MP4 & custom thumbnail upload, scheduled publishing, `Private`-by-default safety, and mandatory user approval gates.
+- **Technologies:** `TypeScript` · `React 19` · `Three.js` · `Node.js` · `SQLite (FTS5)` · `Kokoro-JS / Edge TTS` · `FFmpeg` · `YouTube Data API v3`
+- **Links:** [`Darshan-2006/elsa-personal-ai-companion`](https://github.com/Darshan-2006/elsa-personal-ai-companion) · [**Watch Content Production Demo (MP4)**](https://github.com/Darshan-2006/elsa-personal-ai-companion/blob/main/examples/videos/elsa-content-production-demo.mp4)
 
 ---
 
