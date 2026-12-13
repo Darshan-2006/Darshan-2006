@@ -48,17 +48,37 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 - **Search & Libraries:** `Semantic Search`, `BM25 & Hybrid Retrieval`, `NLTK`, `spaCy` *(exploratory & text-normalization notebooks)*
 
 ### 5. Generative AI, RAG & Agentic Systems
-- **Applied in Projects:** `Large Language Models` (`Gemini`, `Claude`, `Ollama`), `Prompt Engineering`, `Retrieval-Augmented Generation (RAG)`, `Embeddings`, `Similarity Search`, `RAG Evaluation`, `Multimodal AI` (Vision-Language + OCR + Speech), `Model Context Protocol (MCP)` (`12`-tool MCP Server in VISTA)
-- **Building & Exploring:** `Vector Databases` (`Qdrant`), `LangChain`, `AI Agents`, `LangGraph`, `Agentic AI`
+- **Applied in Projects:** `Large Language Models` (`Gemini`, `Claude`, `Ollama`), `LiteLLM`, `LangGraph`, `Prompt Engineering`, `Retrieval-Augmented Generation (RAG)`, `Hybrid Search & Reranking` (`Qdrant`, `FastEmbed / BGE`, `BM25`), `Symbolic Reasoning Verification` (`SymPy`), `Multimodal AI` (`Vision-Language`, `RapidOCR`, `Manim CE`, `Edge TTS`, `FFmpeg`), `Model Context Protocol (MCP)` (`12`-tool MCP Server in VISTA)
+- **Exploring & Advancing:** `Multi-Agent Workflows`, `Agent Evaluation`, `Production Vector Scaling`
 
-### 6. Development Tools *(Daily Workflow)*
-- `Git` · `GitHub` · `VS Code` · `Jupyter Notebook` · `Google Colab` · `FastAPI` · `Flask` · `SQLite` · `Docker`
+### 6. Application Stack & Engineering Tools *(Project Workflow)*
+- `FastAPI` · `SQLAlchemy` · `Alembic` · `PostgreSQL` · `SQLite` · `React` · `TypeScript` · `Three.js / R3F` · `Docker` · `Celery / Redis` · `Pytest` · `Playwright` · `Git` · `GitHub` · `VS Code`
 
 ---
 
 ## Flagship AI Project
 
-### [VISTA — Turn Videos Into Knowledge](https://github.com/Darshan-2006/VISTA)
+### [LEARNVERSE — Multimodal Interactive AI Education OS](https://github.com/Darshan-2006/LEARNVERSE)
+*AI-native learning environment combining stateful multi-mode tutoring, document-grounded hybrid RAG, interactive 3D WebGL laboratories, scientific simulations, automated educational video synthesis, dynamic practice, and knowledge maps.*
+
+<a href="https://github.com/Darshan-2006/LEARNVERSE">
+  <img src="https://raw.githubusercontent.com/Darshan-2006/LEARNVERSE/master/docs/samples/ui_lab_exploded_inspector.png" alt="LEARNVERSE Interactive 3D Turbofan Laboratory — Assembled, Cutaway & Exploded View" width="100%" />
+</a>
+
+- **Problem:** Online learning platforms commonly trap technical subjects inside static text or linear videos, separating conceptual explanations from interactive 3D manipulation, verifiable math, and hands-on experimentation.
+- **What I Implemented:**
+  - **Orchestration, Tutor & Hybrid RAG:** Built a `FastAPI` + `LangGraph` + `LiteLLM` engine supporting 7 tutoring modes, SSE streaming, deterministic `SymPy` symbolic verification, AST-guarded `python -I` sandbox execution, `RapidOCR` + `FastEmbed` + `Qdrant` hybrid retrieval with strict per-user tenant isolation, and Fernet-encrypted BYOK provider credentials.
+  - **Interactive 3D Laboratory & Simulations:** Engineered a `React 19` + `Three.js` / `React Three Fiber` 3D workspace with `trimesh` `.glb` mesh synthesis, ACES Filmic lighting, custom GLSL shaders, **Cutaway Mode**, axial **Exploded View (`0.0× → 1.0×`)**, **Component Inspector**, and **15 deterministic scientific simulations** across Physics, Chemistry, Astronomy, Math, Biology, and CS.
+  - **AI Video Studio & Cross-Module Continuity:** Built a `Headless Edge WebGL` + `Manim CE` + `Edge TTS` + `FFmpeg` documentary pipeline that reuses `ThreeDAsset` 3D Lab models (`qa_frame_1..4` visual audit), paired with Dynamic Practice, expandable Knowledge Space graphs, and My Library persistence across `5` Alembic schema revisions.
+- **Key Engineering Highlights:** Deterministic `SymPy` / subprocess isolation over blind LLM computation · Multi-mesh `.glb` continuity shared from Interactive Lab to Video Studio · Verified `22` Pytest + `6` Vitest checks.
+- **Core Stack:** `Python` · `FastAPI` · `LangGraph` · `LiteLLM` · `Qdrant` · `SymPy` · `SQLAlchemy` · `Alembic` · `React 19` · `TypeScript` · `Three.js / R3F` · `Trimesh` · `Manim CE` · `FFmpeg`
+- **Links:** [`Darshan-2006/LEARNVERSE`](https://github.com/Darshan-2006/LEARNVERSE) · [**Watch 1080p Demo Video (MP4)**](https://github.com/Darshan-2006/LEARNVERSE/blob/master/marketing/LEARNVERSE_LinkedIn_Demo_1080p.mp4)
+
+---
+
+## Featured AI, Machine Learning & Data Science Projects
+
+### 01. [VISTA — Turn Videos Into Knowledge](https://github.com/Darshan-2006/VISTA)
 *AI-powered multimodal video-to-knowledge platform transforming lectures and technical videos into structured, searchable, multilingual learning workspaces.*
 
 <a href="https://github.com/Darshan-2006/VISTA">
@@ -76,9 +96,7 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 
 ---
 
-## Featured AI, Machine Learning & Data Science Projects
-
-### 01. [ELSA — Personal AI Companion](https://github.com/Darshan-2006/elsa-personal-ai-companion)
+### 02. [ELSA — Personal AI Companion](https://github.com/Darshan-2006/elsa-personal-ai-companion)
 *A local-first personal AI companion combining spatial 3D WebGL presence, on-device neural voice, persistent memory, and connected workflows.*
 
 <a href="https://github.com/Darshan-2006/elsa-personal-ai-companion">
@@ -92,7 +110,7 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 
 ---
 
-### 02. [PhishGuard-ML — Real-Time Phishing URL Detection](https://github.com/Darshan-2006/PhishGuard-ML)
+### 03. [PhishGuard-ML — Real-Time Phishing URL Detection](https://github.com/Darshan-2006/PhishGuard-ML)
 *End-to-end machine learning cybersecurity web application with live 30-feature URL extraction and classification.*
 
 <a href="https://github.com/Darshan-2006/PhishGuard-ML">
@@ -106,7 +124,7 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 
 ---
 
-### 03. [Motor Insurance Risk Profiling & Analytics Dashboard](https://github.com/Darshan-2006/motor-insurance-powerbi-dashboard)
+### 04. [Motor Insurance Risk Profiling & Analytics Dashboard](https://github.com/Darshan-2006/motor-insurance-powerbi-dashboard)
 *Actuarial profiling of 508,499 insurance policies pairing Python data auditing with a multi-page Power BI star-schema report.*
 
 <a href="https://github.com/Darshan-2006/motor-insurance-powerbi-dashboard">
@@ -120,7 +138,7 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 
 ---
 
-### 04. [Retail Sales Performance Dashboard](https://github.com/Darshan-2006/pbi-retail-sales-dashboard) · [Zepto Quick-Commerce Analytics](https://github.com/Darshan-2006/zepto-sales-analytics)
+### 05. [Retail Sales Performance Dashboard](https://github.com/Darshan-2006/pbi-retail-sales-dashboard) · [Zepto Quick-Commerce Analytics](https://github.com/Darshan-2006/zepto-sales-analytics)
 *Business intelligence & operational analytics across retail margins, time-intelligence KPIs, SKU Pareto concentration, and delivery SLAs.*
 
 | Retail Sales Power BI (16 Pages · 68 Visuals) | Zepto Quick-Commerce Analytics (1,500 Orders) |
@@ -142,8 +160,8 @@ Skills below are organized honestly by **Hands-On / Project Experience** versus 
 
 ## GitHub Activity & Portfolio Footprint
 
-- **Public Engineering Portfolio:** `10` public project repositories spanning **Generative AI & Multimodal Systems** (`VISTA`, `elsa-personal-ai-companion`), **Applied Machine Learning** (`PhishGuard-ML`), and **Data Science & Business Intelligence** (`Data-Analytics-Portfolio`, `motor-insurance-powerbi-dashboard`, `pbi-retail-sales-dashboard`, `zepto-sales-analytics`, `Superstore-Sales-Performance-Analysis`, `powerbi-portfolio`, `Lookups`).
-- **Core Stack Focus:** Python · FastAPI · Scikit-learn · Multimodal LLMs · Hybrid RAG · MCP · SQL · Pandas · Power BI · React/TypeScript.
+- **Public Engineering Portfolio:** `15` public GitHub repositories (`14` software, AI & analytics repositories plus this profile README) spanning **Generative AI & Multimodal Systems** (`LEARNVERSE`, `VISTA`, `elsa-personal-ai-companion`, `GEN-AI`), **Applied Machine Learning** (`PhishGuard-ML`, `ML`), **Web Development** (`WebTech`), and **Data Science & Business Intelligence** (`Data-Analytics-Portfolio`, `motor-insurance-powerbi-dashboard`, `pbi-retail-sales-dashboard`, `zepto-sales-analytics`, `Superstore-Sales-Performance-Analysis`, `powerbi-portfolio`, `Lookups`).
+- **Core Stack Focus:** Python · FastAPI · LangGraph · LiteLLM · Qdrant · Scikit-learn · Multimodal LLMs & RAG · MCP · SQL · Pandas · Power BI · React / TypeScript / Three.js.
 
 ---
 
